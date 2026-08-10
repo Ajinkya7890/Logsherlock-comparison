@@ -1,0 +1,63 @@
+{
+  "project": {
+    "name": "LogSherlock",
+    "positioning": "AI-assisted log investigation and incident explanation dashboard"
+  },
+  "comparisonPlatforms": [
+    "Datadog",
+    "Splunk",
+    "ELK Stack",
+    "Grafana Loki"
+  ],
+  "valuePropositions": [
+    "Project Goal",
+    "AI Workflow",
+    "Investigation Experience",
+    "Cost",
+    "Learning Curve",
+    "Explainability",
+    "Target Users",
+    "Deployment Complexity",
+    "Automation"
+  ],
+  "radarAxes": [
+    "Ease of Setup",
+    "Explainability",
+    "AI Investigation",
+    "Automation",
+    "Cost Effectiveness",
+    "Learning Curve",
+    "Developer Friendliness",
+    "SME Suitability"
+  ],
+  "timedInvestigationMinutes": {
+    "Datadog": 45,
+    "Splunk": 40,
+    "ELK Stack": 55,
+    "Grafana Loki": 50,
+    "LogSherlock": 12
+  },
+  "featureMatrix": [
+    "Log Collection",
+    "Search",
+    "Filtering",
+    "Timeline",
+    "Correlation",
+    "Root Cause Analysis",
+    "AI Recommendation",
+    "Incident Report",
+    "Chat Assistant",
+    "Auto Investigation",
+    "Knowledge Base"
+  ],
+  "legend": {
+    "native": "Native",
+    "partial": "Partial",
+    "manual": "Requires Manual Work"
+  },
+  "notes": [
+    "Comparison is intended to illustrate workflow differences and project focus rather than benchmark commercial products.",
+    "Illustrative values are used for presentation purposes only and should not be treated as performance measurements.",
+    "Enterprise platforms are described with qualified language such as native, requires configuration, external integration, manual workflow, planned, or community supported."
+  ]
+}
